@@ -34,19 +34,19 @@
     "kiosk": "open -na 'Google Chrome' --args --kiosk --app=http://127.0.0.1:4777 --user-data-dir=/tmp/orrery-kiosk"
   },
   "devDependencies": {
-    "@fontsource/instrument-serif": "5.3.0",
-    "@fontsource/inter": "5.3.0",
-    "@types/react": "19.3.0",
+    "@fontsource/instrument-serif": "6.0.0",
+    "@fontsource/inter": "6.0.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "@xyflow/react": "12.12.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "@xyflow/react": "13.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-markdown": "10.1.0",
     "remark-gfm": "4.0.1",
     "thinking-orbs": "0.3.2",
-    "typescript": "7.0.2",
-    "vite": "8.3.2",
-    "vitest": "5.0.3"
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
